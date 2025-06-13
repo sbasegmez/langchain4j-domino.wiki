@@ -24,3 +24,5 @@ List<Document> docs = DominoDocumentLoader.create(metadataDef)    // Use custom 
 docs.parallelStream().forEach(ingestor::ingest);
 
 ```
+
+*Refer to [IngestNotesHelp.java](https://github.com/sbasegmez/LLM-Demos/blob/1438717d1bf153d55f2aee22bc0a9e92a1d6c4af/langchain4j-demos-cli/src/main/java/com/developi/llm/demo/IngestNotesHelp.java) for the complete code.*
