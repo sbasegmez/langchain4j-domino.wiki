@@ -1,4 +1,4 @@
-```
+```java
 // Ingestor will combine the model + store + splitter
 EmbeddingStoreIngestor ingestor = EmbeddingStoreIngestor.builder()
                                                         .embeddingModel(embeddingModel)
